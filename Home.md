@@ -8,4 +8,7 @@ List of features needed for the Minimum Viable Product (MVP) and its CRUD featur
 
 List of user stories for each MVP
 
+## [Project Board](https://github.com/users/BrandonCope/projects/4)
+
+View our MVP project board
 
