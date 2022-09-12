@@ -1,6 +1,6 @@
 Welcome to the Pokémon Team Builder wiki!
 
-# Pokémon Team Builder
+# Pokémon Team Builder User Stories
 
 ## MVP1:  List of all Pokémon
  - As a user, you can view list of all Pokémon
