@@ -1,6 +1,6 @@
-Welcome to the SDE_JS_Final_Project wiki!
+Welcome to the Pokémon Team Builder wiki!
 
-# JS Final Project
+# Pokémon Team Builder
 
 ## MVP1:  List of all Pokémon
  - As a user, you can view list of all Pokémon
