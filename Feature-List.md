@@ -24,6 +24,6 @@ MVP - Feature List for Pokémon Team Builder
 	- D: n/a
 
 ### BONUS: 
-Generate random team
-Change Team moves
-Items
+        - Generate random team
+        - Change Team moves
+        - Items
