@@ -1,5 +1,9 @@
 Welcome to the Pokémon Team Builder wiki!
 
+## [Project Board](https://github.com/users/BrandonCope/projects/4)
+
+View our MVP project board
+
 ## [Feature List](https://github.com/BrandonCope/Pokemon_Team_Builder/wiki/Feature-List)
 
 List of features needed for the Minimum Viable Product (MVP) and its CRUD features
@@ -8,7 +12,8 @@ List of features needed for the Minimum Viable Product (MVP) and its CRUD featur
 
 List of user stories for each MVP
 
-## [Project Board](https://github.com/users/BrandonCope/projects/4)
+## [Wire Frame](https://github.com/BrandonCope/Pokemon_Team_Builder/wiki/Wire-Frame)
 
-View our MVP project board
+View our wire frame
+
 
