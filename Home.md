@@ -1,6 +1,6 @@
 Welcome to the Pokémon Team Builder wiki!
 
-## [Feature List](https://github.com/BrandonCope/Pokemon_Team_Builder/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/BrandonCope/Pokemon_Team_Builder/wiki/Feature-List)
 
 List of features needed for the Minimum Viable Product (MVP) and its CRUD features
 
